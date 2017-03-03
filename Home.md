@@ -18,6 +18,7 @@ Po ściągnięciu projektu w konsoli odpal komendę `npm install` To skonfiguruj
 Aktualnie są dodane funkcje, które tworzą katalog public, którego zawartość potem możesz użyć w sieci.
 
 Lista funkcji:
+```
 grunt clean -czyszczenie katalogu public
 grunt css -uruchamia konwersję scss do css
 grunt copyfiles -kopiuje pliki ze źródeł do katalogu public
@@ -26,5 +27,6 @@ grunt templates -pobiera pliki szablonu i łączy je z JSONem otrzymanym z serwe
 grunt build -wszystkie operacje po wyżej w jednym ciągu
 grunt htmlminify - minimalizuje wielkość plików HTML w katalogu public
 grunt cssminify - minimalizuje wielkość plików CSS w katalogu public
+```
 
 c.d.n.
