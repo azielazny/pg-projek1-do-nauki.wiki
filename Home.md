@@ -9,6 +9,9 @@ Aby wejść w developa po sklonowaniu użyj następującego ciągu komend:
 git branch -a
 git branch remotes/origin/develop
 ```
+**Aktualizacja wszystkich gałęzi**
+
+Na wszelki wypadek. Aktualizacja wszystkich branchy to git fetch --all
 
 **instalacja**
 
